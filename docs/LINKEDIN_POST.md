@@ -2,9 +2,13 @@
 
 I published a new Autodesk Flame Matchbox shader: Greg Band Pass.
 
-It is a practical band-pass detail tool built around two blur scales: a fine radius and a coarse radius. The shader subtracts the broader blur from the smaller blur to isolate mid-frequency image detail, then gives you controls to enhance it back over the source or preview the detail pass directly.
+I use this kind of filter all the time when I need to find texture that is technically in the image, but hard to see: blown-out areas, pavement, dirt, walls, ground texture, low-contrast edges, or anything I can use as a better tracking target.
 
-I built it for finishing situations where you want a more controlled way to find and shape texture: skin detail, fabric, surface texture, edge grit, or anything living in that middle frequency range that is easy to overdo with a normal sharpen.
+Sometimes the trackable information is there, but it is buried in a frequency range your eye does not naturally grab. Greg Band Pass lets you isolate that middle detail band and make hidden texture easier to see before tracking, roto, cleanup, or paint work.
+
+I used to pay for tools that did this kind of thing. This one is free to use.
+
+Under the hood, it is a practical band-pass detail tool built around two blur scales: a fine radius and a coarse radius. The shader subtracts the broader blur from the smaller blur to isolate mid-frequency image detail, then gives you controls to enhance it back over the source or preview the detail pass directly.
 
 Controls include:
 
@@ -23,4 +27,3 @@ https://github.com/woodie228/greg-band-pass-flame
 As always, the goal is simple: small Flame tools that solve practical finishing problems without making the workflow heavier.
 
 #AutodeskFlame #VFX #PostProduction #ColorGrading #Compositing #Matchbox #Finishing
-
