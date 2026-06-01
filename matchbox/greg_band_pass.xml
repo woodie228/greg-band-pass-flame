@@ -1,0 +1,42 @@
+<ShaderNodePreset SupportsAdaptiveDegradation="False" SupportsAction="False" SupportsTransition="False" SupportsTimeline="False" TimelineUseBack="False" MatteProvider="False" CommercialUsePermitted="True" ShaderType="Matchbox" SoftwareVersion="2017.0.0" LimitInputsToTexture="True" Version="2" Description="Band-pass detail filter built from two blur scales." Name="Greg Band Pass">
+   <Shader Clear="0" GridSubdivision="1" OutputBitDepth="Output" Index="1">
+      <Uniform Max="2" Min="0" Default="0" Inc="1" Tooltip="Choose between enhancement and band preview modes." Row="0" Col="0" Page="0" Type="int" ChannelName="Output Mode" DisplayName="Output Mode" Name="output_mode" ValueType="Popup">
+         <PopupEntry Title="Enhance" Value="0">
+         </PopupEntry>
+         <PopupEntry Title="Signed Detail" Value="1">
+         </PopupEntry>
+         <PopupEntry Title="Absolute Detail" Value="2">
+         </PopupEntry>
+      </Uniform>
+      <Uniform Row="1" Col="0" Page="0" Default="False" Tooltip="Apply the same band-pass behavior to alpha instead of passing alpha through unchanged." Type="bool" ChannelName="Affect Alpha" DisplayName="Affect Alpha" Name="affect_alpha">
+      </Uniform>
+      <Uniform Row="2" Col="0" Page="0" Default="False" Tooltip="Collapse the isolated band to luminance before output." Type="bool" ChannelName="Monochrome" DisplayName="Monochrome" Name="monochrome">
+      </Uniform>
+      <Uniform ResDependent="None" Max="32.0" Min="0.0" Default="2.0" Inc="0.05" Tooltip="Scale the isolated band before display or enhancement." Row="3" Col="0" Page="0" Type="float" ChannelName="Gain" DisplayName="Gain" Name="gain">
+      </Uniform>
+      <Uniform ResDependent="None" Max="256.0" Min="0.1" Default="12.0" Inc="0.1" Tooltip="Larger blur radius in pixels. Raising it pushes the pass toward broader structure." Row="4" Col="0" Page="0" Type="float" ChannelName="Coarse Radius" DisplayName="Coarse Radius" Name="coarse_radius">
+      </Uniform>
+      <Uniform ResDependent="None" Max="1.0" Min="0.0" Default="1.0" Inc="0.01" Tooltip="Blend between the source and the filtered result." Row="0" Col="1" Page="0" Type="float" ChannelName="Mix" DisplayName="Mix" Name="mix_amount">
+      </Uniform>
+      <Uniform ResDependent="None" Max="128.0" Min="0.0" Default="2.0" Inc="0.1" Tooltip="Smaller blur radius in pixels. Raising it removes the very finest texture from the pass." Row="1" Col="1" Page="0" Type="float" ChannelName="Fine Radius" DisplayName="Fine Radius" Name="fine_radius">
+      </Uniform>
+      <Uniform ResDependent="None" Max="4.0" Min="0.0" Default="1.0" Inc="0.01" Tooltip="Extra gain applied only to positive detail values after the master Gain." Row="2" Col="1" Page="0" Type="float" ChannelName="Positive Gain" DisplayName="Positive Gain" Name="positive_gain">
+      </Uniform>
+      <Uniform ResDependent="None" Max="4.0" Min="0.0" Default="1.0" Inc="0.01" Tooltip="Extra gain applied only to negative detail values after the master Gain." Row="3" Col="1" Page="0" Type="float" ChannelName="Negative Gain" DisplayName="Negative Gain" Name="negative_gain">
+      </Uniform>
+      <Uniform ResDependent="None" Max="0.25" Min="-0.25" Default="0.0" Inc="0.005" Tooltip="Offsets the detail band before gain, letting you bias what falls into the positive and negative sides." Row="4" Col="1" Page="0" Type="float" ChannelName="Detail Bias" DisplayName="Detail Bias" Name="detail_bias">
+      </Uniform>
+      <Uniform ResDependent="None" Max="1.0" Min="0.0" Default="0.0" Inc="0.01" Tooltip="Compresses strong detail values to avoid harsh clipping while preserving the sign of the band." Row="0" Col="2" Page="0" Type="float" ChannelName="Soft Clip" DisplayName="Soft Clip" Name="soft_clip">
+      </Uniform>
+      <Uniform Index="0" NoInput="Error" Tooltip="" DisplayName="Front" InputColor="67, 77, 83" Mipmaps="False" GL_TEXTURE_WRAP_T="GL_CLAMP_TO_EDGE" GL_TEXTURE_WRAP_S="GL_CLAMP_TO_EDGE" GL_TEXTURE_MAG_FILTER="GL_LINEAR" GL_TEXTURE_MIN_FILTER="GL_LINEAR" Type="sampler2D" Name="input1">
+      </Uniform>
+   </Shader>
+   <Page Name="Greg Band Pass" Page="0">
+      <Col Name="Band" Col="0" Page="0">
+      </Col>
+      <Col Name="Output" Col="1" Page="0">
+      </Col>
+      <Col Name="Shape" Col="2" Page="0">
+      </Col>
+   </Page>
+</ShaderNodePreset>
