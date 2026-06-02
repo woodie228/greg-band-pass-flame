@@ -4,6 +4,20 @@ Greg Band Pass is a practical Matchbox shader for Autodesk Flame that isolates a
 
 It is meant for real-world finishing work where you want controllable texture, pore/detail emphasis, edge texture exploration, or a clean preview of a specific detail band without leaving Flame.
 
+## Screenshots
+
+### Flame Schematic
+
+![Greg Band Pass Flame schematic](docs/greg_band_pass_flame_schematic.png)
+
+### Source Plate
+
+![Source plate before Greg Band Pass](docs/greg_band_pass_source_plate.png)
+
+### Band-Pass Detail Output
+
+![Greg Band Pass detail output](docs/greg_band_pass_detail_output.png)
+
 ## What It Does
 
 - Builds a band-pass detail layer from two blur scales.
@@ -73,4 +87,3 @@ The compiled `greg_band_pass.mx` is included for convenience. If you prefer to c
 - Written for GLSL 120 for broad Flame compatibility, especially on macOS.
 - Uses a difference-of-blurs method rather than an FFT-domain filter, which keeps it practical for interactive Matchbox work.
 - Commercial use is permitted.
-
