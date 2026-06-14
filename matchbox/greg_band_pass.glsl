@@ -1,5 +1,14 @@
 #version 120
 
+/*
+Greg Band Pass for Autodesk Flame
+Copyright (c) 2026 Ryan Wood
+Contact: ryan@truenorthcreativetech.com
+License: MIT License. See LICENSE in the project repository.
+
+This shader is original work and is not a port of third-party shader code.
+*/
+
 uniform sampler2D input1;
 
 uniform float adsk_result_w;

@@ -87,3 +87,11 @@ The compiled `greg_band_pass.mx` is included for convenience. If you prefer to c
 - Written for GLSL 120 for broad Flame compatibility, especially on macOS.
 - Uses a difference-of-blurs method rather than an FFT-domain filter, which keeps it practical for interactive Matchbox work.
 - Commercial use is permitted.
+- This shader is original work by Ryan Wood and is not a port of third-party shader code.
+- Contact: ryan@truenorthcreativetech.com
+
+## License
+
+Greg Band Pass is released under the MIT License. See [LICENSE](LICENSE).
+
+Commercial use, modification, distribution, and derivative works are permitted under the terms of the MIT License.
